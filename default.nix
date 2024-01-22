@@ -39,6 +39,6 @@ stdenv.mkDerivation {
     gmpy2
     matplotlib
     scipy
-    julia_18
+    julia-bin
   ];
 }
