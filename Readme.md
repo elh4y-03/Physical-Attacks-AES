@@ -18,7 +18,7 @@ Avant de coder, il va falloir mettre en place l'environnement de travail:
 Installez le gestionnaire de paquets Nix (nécessite les permissions sudo, et *curl*).
 
 ```
-curl -L https://nixos.org/nix/install | sh
+curl --proto '=https' --tlsv1.2 -sSf -L https://install.determinate.systems/nix | sh -s -- install
 ```
 
 Suivre les indications à l'écran pour finaliser l'installation.
